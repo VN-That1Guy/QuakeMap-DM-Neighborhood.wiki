@@ -7,6 +7,6 @@ This map is mostly mapped around 16-32 units
 * Ramp boosted jumps (Dumpster, Short stairs at middle) - up to roughly 128 units
 
 # Map Size
-Overall - About 4096x4096
-Train Tracks - At least 256 units wide, buildings below may extend space but do not provide players a way back up
-Cover - At least one in every 512 units (unless it's the train track)
+* Overall - About 4096x4096
+* Train Tracks - At least 256 units wide, buildings below may extend space but do not provide players a way back up
+* Cover - At least one in every 512 units (unless it's the train track)
