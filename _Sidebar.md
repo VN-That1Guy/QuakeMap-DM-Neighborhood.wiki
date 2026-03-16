@@ -1,8 +1,8 @@
 # Pages
-* [Home]
-* [Greybox]
-* [Preproduction]
-* [Metrics]
+## [Home]
+## [Greybox]
+## [Preproduction]
+## [Metrics]
 
 [home]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki
 [greybox]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Greyboxing
