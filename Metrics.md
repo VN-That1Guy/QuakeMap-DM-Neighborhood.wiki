@@ -6,6 +6,7 @@ This map is mostly mapped around 16-32 units
 * Stairs - 16 units up per horizontal unit
 * Ramp boosted jumps (Dumpster, Short stairs at middle) - up to roughly 128 units
 * Cover - At least more than 52 units (or that it covers most of the player)
+* Door height / Minimal Window height - No more than 80 units
 
 # Map Size
 * Overall - About 4096x4096
