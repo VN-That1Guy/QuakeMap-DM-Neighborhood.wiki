@@ -1,1 +1,1 @@
-Welcome to the QuakeMap-DM-Neighborhood wiki!
+Welcome to the DM_Neighborhood wiki!
