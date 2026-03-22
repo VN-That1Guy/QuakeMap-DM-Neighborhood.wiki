@@ -3,9 +3,8 @@
 ### [Metrics]
 ### [Preproduction]
 ### [Greybox]
-### [Playback Testing Round 1] 
+### [Playback Testing] 
 ### [Texturing and Lighting]
-### [Playback Testing Round 2]
 ### [Final Map Walkthrough] 
 
 [home]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki
@@ -13,5 +12,5 @@
 [preproduction]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Initial-Preproduction-Documents
 [metrics]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Metrics
 [texturing and lighting]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Texturing-and-Lighting
-[playback testing round 1]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Playback-Testing-Round-One
+[playback testing]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Playback-Testing-Round-One
 [final map walkthrough]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Final-Map-Walkthrough
