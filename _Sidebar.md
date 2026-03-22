@@ -3,8 +3,8 @@
 ### [Metrics]
 ### [Preproduction]
 ### [Greybox]
-### [Texturing and Lighting]
 ### [Playback Testing Round 1] 
+### [Texturing and Lighting]
 ### [Playback Testing Round 2]
 ### [Final Map Walkthrough] 
 
