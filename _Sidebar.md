@@ -14,5 +14,4 @@
 [metrics]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Metrics
 [texturing and lighting]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Texturing-and-Lighting
 [playback testing round 1]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Playback-Testing-Round-One
-[playback testing round 2]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Playback-Testing-Round-Two
 [final map walkthrough]: https://github.com/VN-That1Guy/QuakeMap-DM-Neighborhood/wiki/Final-Map-Walkthrough
