@@ -6,6 +6,7 @@
 ### [Playback Testing] 
 ### [Texturing and Lighting]
 [Texturing]
+
 [Lighting]
 ### [Final Map Walkthrough] 
 
