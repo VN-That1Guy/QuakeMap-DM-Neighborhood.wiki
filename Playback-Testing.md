@@ -30,4 +30,4 @@ I revised the form to be more shorter and concise and I think that gave me the t
 
 Looking at this so far, I honestly thought the ratings would be much lower. I think it's impressive that I was able to make a map that takes place outside from the usual enclosed interior spaces but having it playable and work as a deathmatch map for Quake was the one thing I was expecting to fail at. I highlight enjoyment as the focus because it is one thing that I think only matters for me as a game designer. Having the map have good aspects or look nice does not make for a well designed map or a fun map to play, even if it's iconic.
 
-Seeing that people enjoy the map overall, I see that I should continue to improve it and I've had more suggestions than feedback, a common one being that I should continue to work on giving the map more vertical spaces outside the train track. 
+Seeing that people enjoy the map overall, I see that I should continue to improve it and I've had more suggestions than feedback for things to fix or resolve, a common one being that I should continue to work on giving the map more vertical spaces outside the train track. 
